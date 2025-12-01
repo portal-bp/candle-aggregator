@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+spring:
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: true
+feed:
+  base-prices:
+    BTC-USD: 29500
+    ETH-USD: 2000
+  volatility:
+    BTC-USD: 20
+    ETH-USD: 5

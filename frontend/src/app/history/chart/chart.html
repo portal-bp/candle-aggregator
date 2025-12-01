@@ -1,0 +1,37 @@
+<div class="symbol-selector">
+  <label>
+    <input type="radio" name="symbol" value="BTC-USD"
+           (change)="onSymbolChange($event)" checked>
+    BTC-USD
+  </label>
+  <label>
+    <input type="radio" name="symbol" value="ETH-USD"
+           (change)="onSymbolChange($event)">
+    ETH-USD
+  </label>
+</div>
+
+<div class="interval-buttons">
+  <button
+    (click)="loadHistoryFromButton($event)"
+    [class.active]="activeIntervalLabel === '5s'">5s</button>
+
+  <button
+    (click)="loadHistoryFromButton($event)"
+    [class.active]="activeIntervalLabel === '10s'">10s</button>
+
+  <button
+    (click)="loadHistoryFromButton($event)"
+    [class.active]="activeIntervalLabel === '1m'">1m</button>
+
+  <button
+    (click)="loadHistoryFromButton($event)"
+    [class.active]="activeIntervalLabel === '15m'">15m</button>
+
+  <button
+    (click)="loadHistoryFromButton($event)"
+    [class.active]="activeIntervalLabel === '1h'">1h</button>
+</div>
+
+
+<div #chartContainer class="chart-container"></div>
