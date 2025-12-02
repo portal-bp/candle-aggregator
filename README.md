@@ -1,4 +1,3 @@
-markdown
 # Candle Aggregator Project
 
 ## Overview
@@ -7,7 +6,7 @@ This project is simple demo that visualizes candlestick and volume data for cryp
 
 - **Angular 21 (standalone components)** for the frontend charting interface.
 - **Lightweight-Charts v4** for rendering candlestick and volume histograms.
-- **Spring Boot (Java)** backend serving historical data and live updates via Server-Sent Events (SSE).
+- **Spring Boot (Java 21)** backend serving historical data and live updates via Server-Sent Events (SSE).
 
 The application uses in-memory ConcurrentHashMap, but while running, loads historical candle data on refresh and continues with live updates without losing old data.
 
